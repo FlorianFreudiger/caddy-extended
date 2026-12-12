@@ -6,8 +6,8 @@ Extra modules:
 - https://github.com/caddy-dns/cloudflare
 - https://github.com/mholt/caddy-dynamicdns
   - Using commit from fork https://github.com/mathiasandresen/caddy-dynamicdns until dynamic_dns option with wildcard exclusion is supported upstream
-- https://github.com/mentimeter/caddy-storage-cf-kv
-- https://github.com/pberkel/caddy-storage-redis
+- https://github.com/AndrianBdn/caddycertkeeper
+  - Note that the S3 backend has to support `If-Match` and `If-None-Match` headers. Backblaze B2 does not.
 - https://github.com/lucaslorentz/caddy-docker-proxy
 - https://github.com/tailscale/caddy-tailscale
 

@@ -14,9 +14,9 @@ on:
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: ${{ github.repository }}
-  PLATFORMS: linux/amd64,linux/arm64,linux/arm/v7,linux/arm/v6
+  PLATFORMS: linux/amd64,linux/arm64,linux/arm/v7
   # Keep at least platform count of latest versions
-  KEEP_LAST: 4
+  KEEP_LAST: 3
 
 jobs:
   update-latest-image:
